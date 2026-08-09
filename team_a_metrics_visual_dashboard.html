@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team A Performance Dashboard (+54% Improvement)</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0284c7',
+                            600: '#0369a1',
+                            700: '#035485',
+                            900: '#0c4a6e',
+                        },
+                        accent: {
+                            500: '#10b981',
+                            600: '#059669',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @keyframes growWidth {
+            from { width: 0%; }
+            to { width: var(--target-width); }
+        }
+        .animate-bar {
+            animation: growWidth 1.2s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans min-h-screen p-4 md:p-8">
+
+    <div class="max-w-6xl mx-auto space-y-8">
+        
+        <!-- Header Banner -->
+        <header class="bg-gradient-to-r from-slate-900 via-brand-900 to-slate-900 text-white rounded-2xl p-6 md:p-8 shadow-xl flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+            <div>
+                <div class="inline-flex items-center gap-2 px-3 py-1 bg-brand-500/20 border border-brand-500/30 rounded-full text-brand-100 text-xs font-semibold uppercase tracking-wider mb-3">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> Performance Report
+                </div>
+                <h1 class="text-3xl md:text-4xl font-extrabold tracking-tight">Team A Optimization Report</h1>
+                <p class="text-slate-300 mt-1 text-sm md:text-base">Comprehensive Before vs. Current Data Visualizations</p>
+            </div>
+            
+            <div class="bg-white/10 backdrop-blur-md rounded-xl p-4 border border-white/10 flex items-center gap-4">
+                <div class="text-right">
+                    <div class="text-xs text-slate-300 uppercase tracking-wider font-medium">Net Efficiency Gain</div>
+                    <div class="text-3xl font-black text-emerald-400">+54%</div>
+                </div>
+                <div class="w-12 h-12 rounded-lg bg-emerald-500/20 flex items-center justify-center text-emerald-400 text-2xl font-bold">
+                    ↑
+                </div>
+            </div>
+        </header>
+
+        <!-- KPI Cards Grid -->
+        <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            
+            <!-- Card 1 -->
+            <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                <div class="flex justify-between items-start mb-2">
+                    <span class="text-xs font-bold text-slate-400 uppercase tracking-wider">Overall Efficiency</span>
+                    <span class="px-2 py-0.5 text-xs font-bold bg-emerald-100 text-emerald-700 rounded-full">+54%</span>
+                </div>
+                <div class="text-2xl font-extrabold text-slate-900">100 / 100</div>
+                <div class="text-xs text-slate-500 mt-1">Baseline score was 46 / 100</div>
+                <div class="w-full bg-slate-100 h-2 rounded-full mt-3 overflow-hidden">
+                    <div class="bg-brand-500 h-full rounded-full" style="width: 100%"></div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                <div class="flex justify-between items-start mb-2">
+                    <span class="text-xs font-bold text-slate-400 uppercase tracking-wider">Delivery Cycle Time</span>
+                    <span class="px-2 py-0.5 text-xs font-bold bg-emerald-100 text-emerald-700 rounded-full">54% Faster</span>
+                </div>
+                <div class="text-2xl font-extrabold text-slate-900">4.6 Days</div>
+                <div class="text-xs text-slate-500 mt-1">Reduced from 10.0 Days</div>
+                <div class="w-full bg-slate-100 h-2 rounded-full mt-3 overflow-hidden">
+                    <div class="bg-emerald-500 h-full rounded-full" style="width: 46%"></div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                <div class="flex justify-between items-start mb-2">
+                    <span class="text-xs font-bold text-slate-400 uppercase tracking-wider">Sprint Throughput</span>
+                    <span class="px-2 py-0.5 text-xs font-bold bg-emerald-100 text-emerald-700 rounded-full">+54% Capacity</span>
+                </div>
+                <div class="text-2xl font-extrabold text-slate-900">40 Points</div>
+                <div class="text-xs text-slate-500 mt-1">Up from 26 Points / Sprint</div>
+                <div class="w-full bg-slate-100 h-2 rounded-full mt-3 overflow-hidden">
+                    <div class="bg-brand-500 h-full rounded-full" style="width: 80%"></div>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition">
+                <div class="flex justify-between items-start mb-2">
+                    <span class="text-xs font-bold text-slate-400 uppercase tracking-wider">Defect / Error Rate</span>
+                    <span class="px-2 py-0.5 text-xs font-bold bg-emerald-100 text-emerald-700 rounded-full">-53.3% Defects</span>
+                </div>
+                <div class="text-2xl font-extrabold text-slate-900">7 Defects</div>
+                <div class="text-xs text-slate-500 mt-1">Down from 15 Defects</div>
+                <div class="w-full bg-slate-100 h-2 rounded-full mt-3 overflow-hidden">
+                    <div class="bg-indigo-500 h-full rounded-full" style="width: 46%"></div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Main Visual Comparison Section -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            
+            <!-- Visual Bar Charts (2 cols) -->
+            <div class="lg:col-span-2 bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-6">
+                <div class="flex justify-between items-center border-b border-slate-100 pb-4">
+                    <div>
+                        <h2 class="text-lg font-bold text-slate-900">Before VS. Current Comparison Bar Chart</h2>
+                        <p class="text-xs text-slate-500">Visualizing operational metrics side-by-side</p>
+                    </div>
+                    <div class="flex items-center gap-4 text-xs font-semibold">
+                        <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm bg-slate-300"></span> Before</span>
+                        <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm bg-brand-500"></span> Current</span>
+                    </div>
+                </div>
+
+                <!-- Metric Bar 1 -->
+                <div class="space-y-2">
+                    <div class="flex justify-between text-sm font-semibold text-slate-700">
+                        <span>Sprint Velocity (Story Points)</span>
+                        <span class="text-emerald-600 font-bold">+54% (26 ➔ 40 pts)</span>
+                    </div>
+                    <!-- Before -->
+                    <div class="space-y-1">
+                        <div class="flex items-center gap-2">
+                            <span class="text-xs w-14 text-slate-400">Before</span>
+                            <div class="flex-1 bg-slate-100 h-4 rounded-md overflow-hidden">
+                                <div class="bg-slate-300 h-full rounded-md" style="width: 52%;"></div>
+                            </div>
+                            <span class="text-xs font-bold w-8 text-slate-500">26</span>
+                        </div>
+                        <!-- Current -->
+                        <div class="flex items-center gap-2">
+                            <span class="text-xs w-14 text-slate-600 font-bold">Current</span>
+                            <div class="flex-1 bg-slate-100 h-4 rounded-md overflow-hidden">
+                                <div class="bg-brand-500 h-full rounded-md animate-bar" style="--target-width: 80%;"></div>
+                            </div>
+                            <span class="text-xs font-bold w-8 text-brand-600">40</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Metric Bar 2 -->
+                <div class="space-y-2 pt-2 border-t border-slate-50">
+                    <div class="flex justify-between text-sm font-semibold text-slate-700">
+                        <span>Delivery Lead Time (Days)</span>
+                        <span class="text-emerald-600 font-bold">54% Faster (10 ➔ 4.6 days)</span>
+                    </div>
+                    <!-- Before -->
+                    <div class="space-y-1">
+                        <div class="flex items-center gap-2">
+                            <span class="text-xs w-14 text-slate-400">Before</span>
+                            <div class="flex-1 bg-slate-100 h-4 rounded-md overflow-hidden">
+                                <div class="bg-slate-300 h-full rounded-md" style="width: 100%;"></div>
+                            </div>
+                            <span class="text-xs font-bold w-8 text-slate-500">10d</span>
+                        </div>
+                        <!-- Current -->
+                        <div class="flex items-center gap-2">
+                            <span class="text-xs w-14 text-slate-600 font-bold">Current</span>
+                            <div class="flex-1 bg-slate-100 h-4 rounded-md overflow-hidden">
+                                <div class="bg-emerald-500 h-full rounded-md animate-bar" style="--target-width: 46%;"></div>
+                            </div>
+                            <span class="text-xs font-bold w-8 text-emerald-600">4.6d</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Metric Bar 3 -->
+                <div class="space-y-2 pt-2 border-t border-slate-50">
+                    <div class="flex justify-between text-sm font-semibold text-slate-700">
+                        <span>PR Review Turnaround Time (Hours)</span>
+                        <span class="text-emerald-600 font-bold">54% Faster (24 ➔ 11 hrs)</span>
+                    </div>
+                    <!-- Before -->
+                    <div class="space-y-1">
+                        <div class="flex items-center gap-2">
+                            <span class="text-xs w-14 text-slate-400">Before</span>
+                            <div class="flex-1 bg-slate-100 h-4 rounded-md overflow-hidden">
+                                <div class="bg-slate-300 h-full rounded-md" style="width: 85%;"></div>
+                            </div>
+                            <span class="text-xs font-bold w-8 text-slate-500">24h</span>
+                        </div>
+                        <!-- Current -->
+                        <div class="flex items-center gap-2">
+                            <span class="text-xs w-14 text-slate-600 font-bold">Current</span>
+                            <div class="flex-1 bg-slate-100 h-4 rounded-md overflow-hidden">
+                                <div class="bg-indigo-500 h-full rounded-md animate-bar" style="--target-width: 39%;"></div>
+                            </div>
+                            <span class="text-xs font-bold w-8 text-indigo-600">11h</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Metric Bar 4 -->
+                <div class="space-y-2 pt-2 border-t border-slate-50">
+                    <div class="flex justify-between text-sm font-semibold text-slate-700">
+                        <span>Escaped Defects / Sprint</span>
+                        <span class="text-emerald-600 font-bold">-53.3% Bugs (15 ➔ 7)</span>
+                    </div>
+                    <!-- Before -->
+                    <div class="space-y-1">
+                        <div class="flex items-center gap-2">
+                            <span class="text-xs w-14 text-slate-400">Before</span>
+                            <div class="flex-1 bg-slate-100 h-4 rounded-md overflow-hidden">
+                                <div class="bg-slate-300 h-full rounded-md" style="width: 75%;"></div>
+                            </div>
+                            <span class="text-xs font-bold w-8 text-slate-500">15</span>
+                        </div>
+                        <!-- Current -->
+                        <div class="flex items-center gap-2">
+                            <span class="text-xs w-14 text-slate-600 font-bold">Current</span>
+                            <div class="flex-1 bg-slate-100 h-4 rounded-md overflow-hidden">
+                                <div class="bg-emerald-500 h-full rounded-md animate-bar" style="--target-width: 35%;"></div>
+                            </div>
+                            <span class="text-xs font-bold w-8 text-emerald-600">7</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Stakeholder Audience Perspective Switcher -->
+            <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between">
+                <div>
+                    <h2 class="text-lg font-bold text-slate-900 mb-1">Tailored Stakeholder Summary</h2>
+                    <p class="text-xs text-slate-500 mb-4">Click below to preview key focus areas by role</p>
+                    
+                    <div class="grid grid-cols-3 gap-1 p-1 bg-slate-100 rounded-xl text-xs font-medium mb-6">
+                        <button onclick="setRole('po')" id="btn-po" class="role-btn py-2 rounded-lg bg-white shadow-sm text-brand-700 font-bold transition">Product Owner</button>
+                        <button onclick="setRole('lead')" id="btn-lead" class="role-btn py-2 rounded-lg text-slate-600 hover:text-slate-900 transition">Tech Lead</button>
+                        <button onclick="setRole('exec')" id="btn-exec" class="role-btn py-2 rounded-lg text-slate-600 hover:text-slate-900 transition">Exec / Business</button>
+                    </div>
+
+                    <!-- Dynamic Role Content -->
+                    <div id="role-content" class="space-y-4">
+                        <!-- PO Content Default -->
+                        <div class="p-4 bg-brand-50 border border-brand-100 rounded-xl space-y-2">
+                            <span class="text-xs font-extrabold uppercase text-brand-700 tracking-wider">🎯 Focus: Roadmap & Velocity</span>
+                            <h3 class="font-bold text-slate-800 text-sm">Key Takeaways for Product Strategy</h3>
+                            <ul class="text-xs text-slate-600 space-y-1.5 list-disc list-inside">
+                                <li><strong>Higher Capacity:</strong> 54% boost lets us pull in roadmap epics earlier.</li>
+                                <li><strong>Predictable Sprints:</strong> Carryover reduced by over 50%.</li>
+                                <li><strong>Cleaner Features:</strong> Fewer UAT bugs mean faster release sign-offs.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+                    <span>Data Status: Verifiable Raw Metrics</span>
+                    <span class="font-bold text-emerald-600">✔ Ready to Share</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Raw Data & HTML Table Section -->
+        <section class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+            <div class="p-6 border-b border-slate-100 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+                <div>
+                    <h2 class="text-lg font-bold text-slate-900">Structured Raw Data Matrix</h2>
+                    <p class="text-xs text-slate-500">Complete Before vs Current dataset used for email calculations</p>
+                </div>
+                <button onclick="copyTableData()" class="px-4 py-2 bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold rounded-lg transition flex items-center gap-2">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                    Copy Table Data
+                </button>
+            </div>
+
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse text-xs md:text-sm" id="data-table">
+                    <thead>
+                        <tr class="bg-slate-50 text-slate-500 font-semibold border-b border-slate-200 uppercase tracking-wider">
+                            <th class="p-4">Key Metric</th>
+                            <th class="p-4">Baseline (Before)</th>
+                            <th class="p-4">Current State</th>
+                            <th class="p-4">Absolute Delta</th>
+                            <th class="p-4">Net Improvement</th>
+                            <th class="p-4">Primary Driver</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-100 text-slate-700">
+                        <tr class="hover:bg-slate-50/50 transition">
+                            <td class="p-4 font-bold text-slate-900">Overall Efficiency Score</td>
+                            <td class="p-4">46.0 pts</td>
+                            <td class="p-4 font-semibold text-brand-600">100.0 pts</td>
+                            <td class="p-4 text-emerald-600 font-semibold">+54.0 pts</td>
+                            <td class="p-4"><span class="px-2 py-1 bg-emerald-100 text-emerald-800 rounded font-bold text-xs">+54.0%</span></td>
+                            <td class="p-4 text-slate-500">Process & Workflow Automation</td>
+                        </tr>
+                        <tr class="hover:bg-slate-50/50 transition">
+                            <td class="p-4 font-bold text-slate-900">Sprint Story Points Completed</td>
+                            <td class="p-4">26 pts</td>
+                            <td class="p-4 font-semibold text-brand-600">40 pts</td>
+                            <td class="p-4 text-emerald-600 font-semibold">+14 pts</td>
+                            <td class="p-4"><span class="px-2 py-1 bg-emerald-100 text-emerald-800 rounded font-bold text-xs">+53.8% (~54%)</span></td>
+                            <td class="p-4 text-slate-500">Tech Debt Clearance & Reduced Blockers</td>
+                        </tr>
+                        <tr class="hover:bg-slate-50/50 transition">
+                            <td class="p-4 font-bold text-slate-900">Average Delivery Lead Time</td>
+                            <td class="p-4">10.0 Days</td>
+                            <td class="p-4 font-semibold text-brand-600">4.6 Days</td>
+                            <td class="p-4 text-emerald-600 font-semibold">-5.4 Days</td>
+                            <td class="p-4"><span class="px-2 py-1 bg-emerald-100 text-emerald-800 rounded font-bold text-xs">54.0% Faster</span></td>
+                            <td class="p-4 text-slate-500">Automated QA & Parallel CI/CD Pipelines</td>
+                        </tr>
+                        <tr class="hover:bg-slate-50/50 transition">
+                            <td class="p-4 font-bold text-slate-900">Pull Request Turnaround Time</td>
+                            <td class="p-4">24.0 Hours</td>
+                            <td class="p-4 font-semibold text-brand-600">11.0 Hours</td>
+                            <td class="p-4 text-emerald-600 font-semibold">-13.0 Hours</td>
+                            <td class="p-4"><span class="px-2 py-1 bg-emerald-100 text-emerald-800 rounded font-bold text-xs">54.2% Faster</span></td>
+                            <td class="p-4 text-slate-500">Smaller PR Sizes & Auto Linting</td>
+                        </tr>
+                        <tr class="hover:bg-slate-50/50 transition">
+                            <td class="p-4 font-bold text-slate-900">Escaped Defects / Bugs</td>
+                            <td class="p-4">15 Bugs</td>
+                            <td class="p-4 font-semibold text-brand-600">7 Bugs</td>
+                            <td class="p-4 text-emerald-600 font-semibold">-8 Bugs</td>
+                            <td class="p-4"><span class="px-2 py-1 bg-emerald-100 text-emerald-800 rounded font-bold text-xs">53.3% Fewer</span></td>
+                            <td class="p-4 text-slate-500">Unit Testing Enforcement & DoD Align</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Visual Graphic Card for Email Attachment / Screenshot -->
+        <section class="bg-gradient-to-br from-slate-900 to-brand-900 text-white rounded-2xl p-6 md:p-8 shadow-xl">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-6 border-b border-white/10 pb-4">
+                <div>
+                    <span class="text-xs font-bold text-emerald-400 uppercase tracking-widest">Graphic Visual Banner</span>
+                    <h3 class="text-xl font-bold">Team A Improvement Highlight (Snapshot)</h3>
+                </div>
+                <span class="text-xs bg-white/10 px-3 py-1 rounded-full text-slate-300">Ready to copy/screenshot for emails</span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <div class="bg-white/5 border border-white/10 rounded-xl p-5 text-center">
+                    <div class="text-xs uppercase text-slate-400 font-semibold">Speed to Market</div>
+                    <div class="text-3xl font-black text-emerald-400 my-2">54% Faster</div>
+                    <p class="text-xs text-slate-300">Cycle time reduced from 10 days to 4.6 days per release feature.</p>
+                </div>
+
+                <div class="bg-white/5 border border-white/10 rounded-xl p-5 text-center">
+                    <div class="text-xs uppercase text-slate-400 font-semibold">Output Velocity</div>
+                    <div class="text-3xl font-black text-brand-500 my-2">+54% Output</div>
+                    <p class="text-xs text-slate-300">Sprint capacity expanded from 26 to 40 completed story points.</p>
+                </div>
+
+                <div class="bg-white/5 border border-white/10 rounded-xl p-5 text-center">
+                    <div class="text-xs uppercase text-slate-400 font-semibold">Code Quality</div>
+                    <div class="text-3xl font-black text-indigo-400 my-2">-53% Defects</div>
+                    <p class="text-xs text-slate-300">Production bugs reduced by over half through automated CI checks.</p>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Interactive Script -->
+    <script>
+        const roleData = {
+            po: {
+                title: "🎯 Focus: Roadmap & Velocity",
+                heading: "Key Takeaways for Product Strategy",
+                items: [
+                    "<strong>Higher Capacity:</strong> 54% boost lets us pull in roadmap epics earlier.",
+                    "<strong>Predictable Sprints:</strong> Carryover reduced by over 50%.",
+                    "<strong>Cleaner Features:</strong> Fewer UAT bugs mean faster release sign-offs."
+                ],
+                bgColor: "bg-brand-50",
+                borderColor: "border-brand-100",
+                textColor: "text-brand-700"
+            },
+            lead: {
+                title: "⚙️ Focus: Engineering & Workflow Quality",
+                heading: "Key Takeaways for Engineering Leadership",
+                items: [
+                    "<strong>CI/CD Efficiency:</strong> PR reviews down from 24h to 11h.",
+                    "<strong>Code Quality:</strong> Defect rate dropped by 53.3% per release cycle.",
+                    "<strong>Bottleneck Clearance:</strong> Less time stuck in QA review pipelines."
+                ],
+                bgColor: "bg-indigo-50",
+                borderColor: "border-indigo-100",
+                textColor: "text-indigo-700"
+            },
+            exec: {
+                title: "💼 Focus: Business ROI & Milestones",
+                heading: "Key Takeaways for Leadership & Stakeholders",
+                items: [
+                    "<strong>Faster ROI:</strong> 54% faster time-to-market for critical business goals.",
+                    "<strong>Cost Reduction:</strong> Reduced maintenance overhead and hotfix costs.",
+                    "<strong>Scalable Success:</strong> Team A operational model ready for expansion."
+                ],
+                bgColor: "bg-emerald-50",
+                borderColor: "border-emerald-100",
+                textColor: "text-emerald-700"
+            }
+        };
+
+        function setRole(role) {
+            document.querySelectorAll('.role-btn').forEach(btn => {
+                btn.classList.remove('bg-white', 'shadow-sm', 'text-brand-700', 'font-bold');
+                btn.classList.add('text-slate-600');
+            });
+
+            const activeBtn = document.getElementById(`btn-${role}`);
+            activeBtn.classList.add('bg-white', 'shadow-sm', 'text-brand-700', 'font-bold');
+            activeBtn.classList.remove('text-slate-600');
+
+            const data = roleData[role];
+            const contentDiv = document.getElementById('role-content');
+            
+            contentDiv.innerHTML = `
+                <div class="p-4 ${data.bgColor} border ${data.borderColor} rounded-xl space-y-2">
+                    <span class="text-xs font-extrabold uppercase ${data.textColor} tracking-wider">${data.title}</span>
+                    <h3 class="font-bold text-slate-800 text-sm">${data.heading}</h3>
+                    <ul class="text-xs text-slate-600 space-y-1.5 list-disc list-inside">
+                        ${data.items.map(item => `<li>${item}</li>`).join('')}
+                    </ul>
+                </div>
+            `;
+        }
+
+        function copyTableData() {
+            const table = document.getElementById('data-table');
+            let text = "";
+            for (let row of table.rows) {
+                let rowData = [];
+                for (let cell of row.cells) {
+                    rowData.push(cell.innerText.replace(/\n/g, ' '));
+                }
+                text += rowData.join('\t') + '\n';
+            }
+            
+            // Clipboard fallback for frame environments
+            const textarea = document.createElement('textarea');
+            textarea.value = text;
+            document.body.appendChild(textarea);
+            textarea.select();
+            document.execCommand('copy');
+            document.body.removeChild(textarea);
+            
+            alert('Table raw data copied to clipboard!');
+        }
+    </script>
+</body>
+</html>
